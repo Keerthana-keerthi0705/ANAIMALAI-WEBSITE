@@ -1,0 +1,226 @@
+/* Safari Page Styles - Figma Re-creation */
+
+   🌳 SAFARI EXPERIENCES PAGE STYLES (Figma Theme Exact Match)
+   ========================================================================== */
+
+/* Hero Banner Layout */
+.safari-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 75px;
+}
+
+.hero-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e2f0d9;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.safari-hero-content h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+/* Page Section background color - Light Pastel Green Tint */
+.safari-journeys-section {
+    background-color: #eef2eb; 
+    padding: 60px 0 100px 0;
+}
+
+.section-title-area {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1b4332;
+    letter-spacing: 1.5px;
+}
+
+.section-title-area h2 {
+    font-size: 32px;
+    color: #1b4332;
+    font-weight: 700;
+    margin: 5px 0 0 0;
+}
+
+/* Safari Flex Cards Row Framework */
+.safari-flex-card {
+    display: grid;
+    grid-template-columns: 4.5fr 5.5fr;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: visible; /* Allows floating elements if needed */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    margin-bottom: 60px;
+    position: relative;
+}
+
+/* Direct reverse grid direction alignment rules */
+.card-reverse {
+    grid-template-columns: 5.5fr 4.5fr;
+}
+
+.safari-card-img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+}
+
+.safari-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Enforcing rounding curve adjustments over dynamic content directions */
+.safari-flex-card:not(.card-reverse) .safari-card-img img {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.card-reverse .safari-card-img img {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Right content element details padding rules */
+.safari-card-details {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.location-badge {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1b4332;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.safari-card-details h3 {
+    font-size: 28px;
+    color: #1b4332;
+    margin: 0 0 12px 0;
+    font-weight: 700;
+}
+
+.safari-desc-text {
+    font-size: 14px;
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0 0 25px 0;
+}
+
+/* Feature grid layout structure badges */
+.safari-features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #eefdf4; /* Light green tint fill background inside card values */
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.feature-badge-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.badge-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.badge-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #52b788;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.badge-val {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.badge-val-full {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2d3748;
+    line-height: 1.4;
+}
+
+/* Buttons positioning logic matching absolute layouts */
+.btn-enquiry {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 28px;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    position: absolute;
+    bottom: -20px; /* Floats off the edge cleanly */
+    box-shadow: 0 4px 15px rgba(27, 67, 50, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-enquiry:hover {
+    background-color: #143225;
+}
+
+.btn-pos-right {
+    right: 40px;
+}
+
+.btn-pos-left {
+    left: 40px;
+}
+
+/* Responsive Adaptive CSS Layout definitions */
+@media (max-width: 992px) {
+    .safari-flex-card, .card-reverse {
+        grid-template-columns: 1fr;
+    }
+    .safari-card-img {
+        min-height: 260px;
+    }
+    .safari-card-img img, .card-reverse .safari-card-img img {
+        border-radius: 20px 20px 0 0 !important;
+    }
+    .safari-card-details {
+        padding: 40px 30px 50px 30px;
+    }
+    .btn-enquiry {
+        position: relative;
+        bottom: 0;
+        left: 0 !important;
+        right: 0 !important;
+        text-align: center;
+        margin-top: 15px;
+    }
+}

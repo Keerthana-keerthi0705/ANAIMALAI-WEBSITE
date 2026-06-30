@@ -1,0 +1,145 @@
+/* Destination Page Styles - Figma Re-creation */
+
+.dest-hero {
+    position: relative;
+    height: 75vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55));
+    z-index: 2;
+}
+
+.dest-hero-container {
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dest-hero-content {
+    max-width: 650px;
+    color: #ffffff;
+    padding-top: 60px;
+}
+
+.dest-hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.dest-hero-content p {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+
+
+   ⛰️ FIGMA BLUR AND FLOATING CARD EXACT MATCH FIX
+   ========================================================================== */
+
+.dest-wide-card {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Exact height for the strip container */
+    margin-bottom: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Background Image Blur Logic Fix */
+.card-blur-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Spreads beautifully across the full width */
+    filter: blur(25px) brightness(0.6); /* Increased blur to match Figma smooth gradient */
+    transform: scale(1.15); /* Eliminates sharp white borders from filter leak */
+    z-index: 1;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); /* Mutes the background further */
+    z-index: 2;
+}
+
+.dest-card-content {
+    position: relative;
+    width: 90%;
+    max-width: 1140px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+}
+
+.dest-title-text {
+    font-size: 26px;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Makes text pop over blur */
+}
+
+/* Sharp Inner Floating Card Layer Fix */
+.dest-inner-floating-card {
+    width: 320px;
+    height: 320px;
+    border-radius: 32px; /* Smooth rounded corners like Figma design */
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45); /* Gives depth to separate from background */
+    border: 2px solid rgba(255, 255, 255, 0.3); /* Clear distinct border line */
+}
+
+.dest-inner-floating-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the inside animal picture stays sharp without distortion */
+}
+
+
+/* Responsive Grid Rules */
+@media (max-width: 768px) {
+    .dest-hero { height: 55vh; }
+    .dest-hero-content h1 { font-size: 34px; }
+    .dest-wide-card { height: auto; padding: 40px 20px; }
+    .dest-card-content { flex-direction: column; gap: 30px; text-align: center; }
+    .dest-inner-floating-card { width: 280px; height: 280px; }
+}
+

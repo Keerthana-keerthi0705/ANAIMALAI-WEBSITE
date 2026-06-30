@@ -1,0 +1,2499 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-green: #1b4332;
+    --accent-green: #2d6a4f;
+    --light-bg: #eaf4f0;       /* Perfect light green background for cards block */
+    --dark-charcoal: #1e1e1e;
+    --pure-white: #ffffff;
+    --text-muted: #555555;
+    --font-main: 'Poppins', sans-serif;
+}
+
+/* --- Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--dark-charcoal);
+    background-color: var(--pure-white);
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.sub-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent-green);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--primary-green);
+    font-weight: 700;
+}
+
+/* --- Header / Navbar --- */
+.main-header {
+    position: relative;
+    width: 100%;
+    z-index: 100;
+    padding: 15px 0;
+    background-color: var(--pure-white);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    height: 45px;
+    width: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    color: var(--primary-green);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+
+.logo-subtitle {
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    text-transform: lowercase;
+}
+
+.nav-links a {
+    color: var(--dark-charcoal);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--primary-green);
+    font-weight: 600;
+}
+
+.btn-book {
+    background-color: var(--primary-green);
+    color: var(--pure-white);
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.btn-book:hover {
+    background-color: var(--accent-green);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/img2.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: var(--pure-white);
+}
+
+.hero-title {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-title span {
+    color: #a3b18a;
+}
+
+.hero-desc {
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: #f0f0f0;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-white {
+    background-color: var(--pure-white);
+    color: var(--primary-green);
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-transparent {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: var(--pure-white);
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- About Us --- */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-text {
+    flex: 1.2;
+}
+
+.about-text h2 {
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.about-image-wrapper {
+    flex: 0.8;
+}
+
+.about-img {
+    width: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+/* --- Destinations Layout Fixed --- */
+.destinations-section {
+    background-color: var(--light-bg);
+    padding: 80px 0;
+}
+
+.destinations-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.btn-outline-green {
+    border: 1px solid var(--primary-green);
+    color: var(--primary-green);
+    background-color: var(--pure-white);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.destinations-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Horizontal Row Flow Alignment */
+}
+
+.dest-card {
+    flex: 1;
+    background: var(--pure-white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.dest-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    font-size: 14px;
+    color: var(--dark-charcoal);
+    margin-bottom: 5px;
+}
+
+.card-content p {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+/* --- Gallery Grid Layout --- */
+.gallery-preview-section {
+    padding: 80px 0;
+}
+
+.gallery-preview-section h2 {
+    margin-bottom: 40px;
+}
+
+.gallery-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 950px;
+    margin: 0 auto 40px auto;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.item-1 { grid-column: span 2; grid-row: span 2; height: 350px; }
+.item-2 { grid-column: span 2; grid-row: span 1; height: 165px; }
+.item-3 { grid-column: span 1; grid-row: span 1; height: 165px; }
+.item-4 { grid-column: span 1; grid-row: span 1; height: 165px; }
+.item-5 { grid-column: span 2; grid-row: span 1; height: 220px; }
+.item-6 { grid-column: span 2; grid-row: span 1; height: 220px; }
+
+.btn-gallery {
+    background-color: var(--primary-green);
+    color: var(--pure-white);
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('../assets/images/img14.png') no-repeat center center/cover;
+    padding: 100px 0;
+    color: var(--pure-white);
+}
+
+.cta-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* --- Footer --- */
+.footer-section {
+    background-color: var(--pure-white);
+    padding: 60px 0 30px 0;
+    border-top: 1px solid #eeeeee;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-about { max-width: 300px; }
+.footer-about p { font-size: 13px; color: var(--text-muted); margin-top: 15px; }
+.footer-links h4 { font-size: 15px; color: var(--primary-green); margin-bottom: 15px; }
+.footer-links ul { list-style: none; }
+.footer-links ul li { margin-bottom: 8px; }
+.footer-links ul li a { text-decoration: none; color: var(--text-muted); font-size: 13px; }
+.footer-links p { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
+
+/* Responsive Grid Fixes */
+@media (max-width: 992px) {
+    .destinations-grid { flex-wrap: wrap; justify-content: center; }
+    .dest-card { min-width: 250px; }
+}
+@media (max-width: 768px) {
+    .nav-links, .nav-action { display: none; }
+    .about-container { flex-direction: column; }
+    .destinations-header { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .gallery-grid-layout { grid-template-columns: 1fr; grid-template-areas: none; }
+    .grid-item { height: 200px !important; }
+}
+
+/* ==========================================================================
+   ⛰️ DESTINATION PAGE EXACT 5 IMAGE MAPPING FLOW 
+   ========================================================================== */
+
+/* Top Left Logo Size Tuning */
+.top-logo {
+    width: 42px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Hero Banner Layout Background (img15.png) */
+.dest-hero {
+    height: 65vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)), url('../assets/images/img15.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.dest-hero-content {
+    max-width: 700px;
+    color: var(--pure-white);
+}
+
+.dest-hero-content h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.dest-hero-content p {
+    font-size: 15px;
+    color: #f0f0f0;
+    opacity: 0.9;
+}
+
+/* Wide Cards Settings with Figma Overlay Glass-Blur Logic */
+.destinations-detail-section {
+    padding: 60px 0;
+    background-color: var(--pure-white);
+}
+
+.dest-wide-card {
+    width: 100%;
+    height: 380px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* Background Muted Blurred Setup (Reuses the same img assets to save count) */
+.card-bg-1 { background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../assets/images/img16.png') no-repeat center center/cover; }
+.card-bg-2 { background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../assets/images/img17.png') no-repeat center center/cover; }
+.card-bg-3 { background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../assets/images/img18.png') no-repeat center center/cover; }
+
+.dest-wide-content {
+    width: 90%;
+    max-width: 1050px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5;
+}
+
+.dest-number {
+    font-size: 24px;
+    color: var(--pure-white);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Front Sharp Centered Card View */
+.dest-inner-card {
+    width: 300px;
+    height: 300px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.dest-inner-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile Friendly Layout Adjustment */
+@media (max-width: 768px) {
+    .dest-hero { height: 50vh; }
+    .dest-hero-content h1 { font-size: 32px; }
+    .dest-wide-card { height: auto; padding: 40px 0; border-radius: 0; }
+    .dest-wide-content { flex-direction: column; gap: 25px; text-align: center; }
+    .dest-inner-card { width: 250px; height: 250px; }
+}
+
+/* destination.css */
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Use same font for full analysis logic */
+}
+
+/* Base Styles */
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Section */
+.main-header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    background: transparent;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.logo-subtitle {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a.active {
+    color: #2e7d32; /* active green font for full analysis logic */
+    font-weight: 600;
+}
+
+.btn-book {
+    background-color: #1b5e20;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero-section-unused {
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../assets/images/hero_img.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+/* Destination Cards Section */
+.destination-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.dest-card-unused {
+    position: relative;
+    width: 100%;
+    height: 400px; /* absolute layout logic standard for full analysis logic */
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Destination numbers and titles */
+.dest-number-title {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 5;
+}
+
+/* Image Wrapper logic for absolute positioning within standard layout standard logic */
+.dest-image-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Images inside logic analysis logic paths logic standard */
+.dest-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Card-specific background images */
+.card-1 .dest-image-wrapper {
+    background-image: url('../assets/images/img1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-2 .dest-image-wrapper {
+    background-image: url('../assets/images/img2.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-3 .dest-image-wrapper {
+    background-image: url('../assets/images/img3.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* ==========================================================================
+   ⛰️ FIGMA PERFECT DESTINATION PAGE LAYOUT (Fixed 'assets' Spelling)
+   ========================================================================== */
+
+/* Navbar Component Fixes */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 45px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-subtitle {
+    color: #a3b18a;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* Hero Section Layering */
+.dest-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.55));
+}
+
+.dest-hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.dest-hero-content {
+    max-width: 655px;
+    color: #ffffff;
+}
+
+.dest-hero-content h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.dest-hero-content p {
+    font-size: 15px;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Wide Cards Layering (Figma Glass-Blur Overlay Layout) */
+.destinations-detail-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.dest-wide-card {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    margin-bottom: 30px;
+    border-radius: 0px; /* Sharp outer corners like Figma */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Background Image Blur Logic */
+.card-blur-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(12px) brightness(0.65); /* Recreates the blurred card effect from Figma */
+    transform: scale(1.08); /* Cleans visual artifact leaks on container edges */
+    z-index: 1;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+.dest-card-content {
+    position: relative;
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+}
+
+.dest-title-text {
+    font-size: 22px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Sharp Inner Floating Card View */
+.dest-inner-floating-card {
+    width: 330px;
+    height: 330px;
+    border-radius: 28px; /* Distinct rounded corners for center images */
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dest-inner-floating-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mobile Responsive Flow */
+@media (max-width: 768px) {
+    .dest-hero { height: 50vh; }
+    .dest-hero-content h1 { font-size: 32px; }
+    .dest-wide-card { height: auto; padding: 40px 20px; }
+    .dest-card-content { flex-direction: column; gap: 25px; text-align: center; }
+    .dest-inner-floating-card { width: 260px; height: 260px; }
+}
+/* ==========================================================================
+   ⛰️ FIGMA PERFECT DESTINATION PAGE DESIGN (Exact Paths & Extensions)
+   ========================================================================== */
+
+/* Navbar Adjustments */
+.main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    padding: 20px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 45px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-subtitle {
+    color: #a3b18a;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* Nav Menu Items Alignment */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ffffff;
+}
+
+.btn-book {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Hero Display Setup */
+.dest-hero {
+    position: relative;
+    height: 75vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55));
+    z-index: 2;
+}
+
+.dest-hero-container {
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dest-hero-content {
+    max-width: 650px;
+    color: #ffffff;
+    padding-top: 60px;
+}
+
+.dest-hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.dest-hero-content p {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+/* Wide Cards Settings (Figma Glass-Blur Design Pattern) */
+.destinations-detail-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.dest-wide-card {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    margin-bottom: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card Background Blur Logic */
+.card-blur-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(15px) brightness(0.65); /* Figma Blur Simulation */
+    transform: scale(1.1); /* Removes edge screen artifacts */
+    z-index: 1;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+.dest-card-content {
+    position: relative;
+    width: 85%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+}
+
+.dest-title-text {
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Floating Sharp Centered Component Card */
+.dest-inner-floating-card {
+    width: 340px;
+    height: 340px;
+    border-radius: 28px; /* Smooth rounded shape matching Figma inner card */
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.dest-inner-floating-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive Grid Rules */
+@media (max-width: 768px) {
+    .dest-hero { height: 55vh; }
+    .dest-hero-content h1 { font-size: 34px; }
+    .dest-wide-card { height: auto; padding: 40px 20px; }
+    .dest-card-content { flex-direction: column; gap: 30px; text-align: center; }
+    .dest-inner-floating-card { width: 280px; height: 280px; }
+}
+/* ==========================================================================
+   ⛰️ FIGMA BLUR AND FLOATING CARD EXACT MATCH FIX
+   ========================================================================== */
+
+.dest-wide-card {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Exact height for the strip container */
+    margin-bottom: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Background Image Blur Logic Fix */
+.card-blur-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Spreads beautifully across the full width */
+    filter: blur(25px) brightness(0.6); /* Increased blur to match Figma smooth gradient */
+    transform: scale(1.15); /* Eliminates sharp white borders from filter leak */
+    z-index: 1;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); /* Mutes the background further */
+    z-index: 2;
+}
+
+.dest-card-content {
+    position: relative;
+    width: 90%;
+    max-width: 1140px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+}
+
+.dest-title-text {
+    font-size: 26px;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Makes text pop over blur */
+}
+
+/* Sharp Inner Floating Card Layer Fix */
+.dest-inner-floating-card {
+    width: 320px;
+    height: 320px;
+    border-radius: 32px; /* Smooth rounded corners like Figma design */
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45); /* Gives depth to separate from background */
+    border: 2px solid rgba(255, 255, 255, 0.3); /* Clear distinct border line */
+}
+
+.dest-inner-floating-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the inside animal picture stays sharp without distortion */
+}
+/* ==========================================================================
+   ⛰️ NO BLUR - FULL IMAGE FIT DESTINATION PAGE LAYOUT
+   ========================================================================== */
+
+/* Navbar Specifics */
+.main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    padding: 20px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 45px;
+    height: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-subtitle {
+    color: #a3b18a;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-book {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.dest-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.55));
+    z-index: 2;
+}
+
+.dest-hero-container {
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dest-hero-content {
+    max-width: 650px;
+    color: #ffffff;
+}
+
+.dest-hero-content h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Wide Cards Section - Exact Image Fit Setup */
+.destinations-detail-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.dest-wide-card {
+    position: relative;
+    width: 100%;
+    height: 380px; /* Exact box height as per requirement */
+    margin-bottom: 35px;
+    display: flex;
+    align-items: flex-start; /* Aligns text to top left like figma */
+    padding: 30px;
+    overflow: hidden;
+}
+
+/* Mapping Exact Images to Backgrounds smoothly */
+.card-topslip {
+    background: url('../assets/images/img16.png') no-repeat center center/cover;
+}
+
+.card-parambikulam {
+    background: url('../assets/images/img17.png') no-repeat center center/cover;
+}
+
+.card-valparai {
+    background: url('../assets/images/img18.png') no-repeat center center/cover;
+}
+
+/* Clean Muted Overlay so text is easily readable */
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    z-index: 1;
+}
+
+.dest-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.dest-title-text {
+    font-size: 22px;
+    color: #ffffff;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive Rules */
+@media (max-width: 768px) {
+    .dest-hero { height: 50vh; }
+    .dest-hero-content h1 { font-size: 32px; }
+    .dest-wide-card { height: 280px; padding: 20px; }
+    .dest-title-text { font-size: 18px; }
+}
+/* ==========================================================================
+   👣 FIGMA EXACT MATCH FOOTER DESIGN
+   ========================================================================== */
+
+.main-footer {
+    background-color: #ffffff;
+    padding: 60px 0 40px 0;
+    border-top: 1px solid #e5e5e5;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2.5fr 1.5fr 1.5fr 2fr;
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-col h3 {
+    color: #1b4332; /* Figma Exact Dark Green Title */
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #2D3748;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #1b4332;
+}
+
+/* Brand Grid Layout */
+.footer-logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.footer-logo {
+    width: 42px;
+    height: auto;
+}
+
+.footer-logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.f-title {
+    color: #1b4332;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.f-subtitle {
+    color: #52b788;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.footer-desc {
+    font-size: 13px;
+    color: #4A5568;
+    line-height: 1.6;
+    max-width: 260px;
+}
+
+/* Contact Column Specifics */
+.footer-contact p {
+    font-size: 14px;
+    color: #2D3748;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icon {
+    color: #1b4332;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Responsive Scaling */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .footer-desc {
+        max-width: 100%;
+    }
+}
+
+/* ==========================================================================
+   🧭 FIXED PURE SOLID WHITE NAVBAR
+   ========================================================================== */
+
+.main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    
+    /* 🤍 Pure solid white background bar */
+    background-color: #ffffff; 
+    
+    /* Clean shadow for separation from background image */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    
+    padding: 15px 0; 
+    box-sizing: border-box;
+}
+
+/* Container locking alignment grid */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 45px;
+    height: auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Darkened text colors so it looks sharp on pure white background */
+.logo-title {
+    color: #1b4332; /* Rich Dark Green */
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-subtitle {
+    color: #52b788; /* Fresh Forest Green */
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+/* Nav Menu links setup */
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #2d3748; /* Crisp charcoal gray text for readability */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+/* Hover and active tracking states matching dark green theme */
+.nav-links a:hover, .nav-links a.active {
+    color: #1b4332; 
+}
+
+.btn-book {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-book:hover {
+    background-color: #143225;
+}
+/* ஏற்கனவே குடுத்த அதே Gallery CSS-தான், இதுல ரெண்டு சப்-ரோஸும் பக்காவா ஒர்க் ஆகும் */
+.gallery-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.gallery-sub-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    width: 100%;
+}
+
+.gallery-card {
+    position: relative;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.height-tall { height: 520px; }
+.height-medium { height: 380px; }
+.height-short { height: 250px; }
+.height-square { height: 280px; }
+/* ==========================================================================
+   🌳 SAFARI EXPERIENCES PAGE STYLES (Figma Theme Exact Match)
+   ========================================================================== */
+
+/* Hero Banner Layout */
+.safari-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 75px;
+}
+
+.hero-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e2f0d9;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.safari-hero-content h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+/* Page Section background color - Light Pastel Green Tint */
+.safari-journeys-section {
+    background-color: #eef2eb; 
+    padding: 60px 0 100px 0;
+}
+
+.section-title-area {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1b4332;
+    letter-spacing: 1.5px;
+}
+
+.section-title-area h2 {
+    font-size: 32px;
+    color: #1b4332;
+    font-weight: 700;
+    margin: 5px 0 0 0;
+}
+
+/* Safari Flex Cards Row Framework */
+.safari-flex-card {
+    display: grid;
+    grid-template-columns: 4.5fr 5.5fr;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: visible; /* Allows floating elements if needed */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    margin-bottom: 60px;
+    position: relative;
+}
+
+/* Direct reverse grid direction alignment rules */
+.card-reverse {
+    grid-template-columns: 5.5fr 4.5fr;
+}
+
+.safari-card-img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+}
+
+.safari-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Enforcing rounding curve adjustments over dynamic content directions */
+.safari-flex-card:not(.card-reverse) .safari-card-img img {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.card-reverse .safari-card-img img {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Right content element details padding rules */
+.safari-card-details {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.location-badge {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1b4332;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.safari-card-details h3 {
+    font-size: 28px;
+    color: #1b4332;
+    margin: 0 0 12px 0;
+    font-weight: 700;
+}
+
+.safari-desc-text {
+    font-size: 14px;
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0 0 25px 0;
+}
+
+/* Feature grid layout structure badges */
+.safari-features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #eefdf4; /* Light green tint fill background inside card values */
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.feature-badge-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.badge-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.badge-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #52b788;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.badge-val {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.badge-val-full {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2d3748;
+    line-height: 1.4;
+}
+
+/* Buttons positioning logic matching absolute layouts */
+.btn-enquiry {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 28px;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    position: absolute;
+    bottom: -20px; /* Floats off the edge cleanly */
+    box-shadow: 0 4px 15px rgba(27, 67, 50, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-enquiry:hover {
+    background-color: #143225;
+}
+
+.btn-pos-right {
+    right: 40px;
+}
+
+.btn-pos-left {
+    left: 40px;
+}
+
+/* Responsive Adaptive CSS Layout definitions */
+@media (max-width: 992px) {
+    .safari-flex-card, .card-reverse {
+        grid-template-columns: 1fr;
+    }
+    .safari-card-img {
+        min-height: 260px;
+    }
+    .safari-card-img img, .card-reverse .safari-card-img img {
+        border-radius: 20px 20px 0 0 !important;
+    }
+    .safari-card-details {
+        padding: 40px 30px 50px 30px;
+    }
+    .btn-enquiry {
+        position: relative;
+        bottom: 0;
+        left: 0 !important;
+        right: 0 !important;
+        text-align: center;
+        margin-top: 15px;
+    }
+}
+/* ==========================================================================
+   🌳 SAFARI EXPERIENCES PAGE STYLES (Figma Theme Exact Match)
+   ========================================================================== */
+
+/* Hero Banner Layout */
+.safari-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 75px;
+}
+
+.hero-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #e2f0d9;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.safari-hero-content h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+/* Page Section background color - Light Pastel Green Tint */
+.safari-journeys-section {
+    background-color: #eef2eb; 
+    padding: 60px 0 100px 0;
+}
+
+.section-title-area {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1b4332;
+    letter-spacing: 1.5px;
+}
+
+.section-title-area h2 {
+    font-size: 32px;
+    color: #1b4332;
+    font-weight: 700;
+    margin: 5px 0 0 0;
+}
+
+/* Safari Flex Cards Row Framework */
+.safari-flex-card {
+    display: grid;
+    grid-template-columns: 4.5fr 5.5fr;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: visible; /* Allows floating elements if needed */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    margin-bottom: 60px;
+    position: relative;
+}
+
+/* Direct reverse grid direction alignment rules */
+.card-reverse {
+    grid-template-columns: 5.5fr 4.5fr;
+}
+
+.safari-card-img {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+}
+
+.safari-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Enforcing rounding curve adjustments over dynamic content directions */
+.safari-flex-card:not(.card-reverse) .safari-card-img img {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.card-reverse .safari-card-img img {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Right content element details padding rules */
+.safari-card-details {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.location-badge {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1b4332;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.safari-card-details h3 {
+    font-size: 28px;
+    color: #1b4332;
+    margin: 0 0 12px 0;
+    font-weight: 700;
+}
+
+.safari-desc-text {
+    font-size: 14px;
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0 0 25px 0;
+}
+
+/* Feature grid layout structure badges */
+.safari-features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #eefdf4; /* Light green tint fill background inside card values */
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.feature-badge-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.badge-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.badge-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #52b788;
+    display: block;
+    letter-spacing: 0.5px;
+}
+
+.badge-val {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.badge-val-full {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2d3748;
+    line-height: 1.4;
+}
+
+/* Buttons positioning logic matching absolute layouts */
+.btn-enquiry {
+    background-color: #1b4332;
+    color: #ffffff;
+    padding: 12px 28px;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 6px;
+    position: absolute;
+    bottom: -20px; /* Floats off the edge cleanly */
+    box-shadow: 0 4px 15px rgba(27, 67, 50, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-enquiry:hover {
+    background-color: #143225;
+}
+
+.btn-pos-right {
+    right: 40px;
+}
+
+.btn-pos-left {
+    left: 40px;
+}
+
+/* Responsive Adaptive CSS Layout definitions */
+@media (max-width: 992px) {
+    .safari-flex-card, .card-reverse {
+        grid-template-columns: 1fr;
+    }
+    .safari-card-img {
+        min-height: 260px;
+    }
+    .safari-card-img img, .card-reverse .safari-card-img img {
+        border-radius: 20px 20px 0 0 !important;
+    }
+    .safari-card-details {
+        padding: 40px 30px 50px 30px;
+    }
+    .btn-enquiry {
+        position: relative;
+        bottom: 0;
+        left: 0 !important;
+        right: 0 !important;
+        text-align: center;
+        margin-top: 15px;
+    }
+}
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff;
+}
+.gallery-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.gallery-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.gallery-sub-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    width: 100%;
+}
+.gallery-card {
+    position: relative;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.height-tall { height: 520px; }
+.height-medium { height: 380px; }
+.height-short { height: 250px; }
+.height-square { height: 280px; }
+/* ==========================================================================
+   📸 FIGMA EXACT MATCH - FLEXBOX IMAGE GALLERY CONTAINER STYLES
+   ========================================================================== */
+
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+/* Master wrapper that matches the centered 1200px container grid perfectly */
+.gallery-master-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Precise visual gap between card sections */
+}
+
+/* Base structural alignment rows */
+.gallery-flex-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.gallery-nested-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+.gallery-split-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Base Card Object Rules */
+.gallery-item {
+    border-radius: 16px; /* Exact curvature curves matching layout */
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 📐 EXACT HEIGHT MATRICES FROM THE FIGMA WORKSPACE BLUEPRINT */
+.item-tall-elephant {
+    width: 32%;
+    height: 600px;
+}
+
+.item-wide-treehouse {
+    height: 290px;
+}
+
+.item-square-bison, .item-square-peacock {
+    width: 50%;
+    height: 290px;
+}
+
+.item-square-tiger {
+    width: 32%;
+    height: 300px;
+}
+
+.item-wide-deer {
+    width: 68%;
+    height: 300px;
+}
+
+.item-tall-bison {
+    width: 32%;
+    height: 520px;
+}
+
+.item-wide-snake {
+    height: 250px;
+}
+
+.item-wide-bear {
+    height: 250px;
+}
+
+.item-full-landscape-base {
+    width: 100%;
+    height: 320px;
+}
+
+/* 📱 Fluid Mobile Responsive Adaptation rules */
+@media (max-width: 850px) {
+    .gallery-flex-row, .gallery-split-row {
+        flex-direction: column;
+    }
+    .item-tall-elephant, .item-wide-treehouse, .item-square-bison, 
+    .item-square-peacock, .item-square-tiger, .item-wide-deer, 
+    .item-tall-bison, .item-wide-snake, .item-wide-bear, .item-full-landscape-base {
+        width: 100% !important;
+        height: 280px !important; /* Balanced grid rows on phones */
+    }
+}
+/* ==========================================================================
+   📸 FIGMA PERFECT MATCH - ACCURATE LAYOUT CONFIGURATION
+   ========================================================================== */
+
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.gallery-master-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px; /* Exact visual separation gap */
+}
+
+.gallery-flex-row {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.gallery-nested-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex-grow: 1;
+    width: 68%;
+}
+
+.gallery-split-row {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.gallery-item {
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    background-color: #f3f3f3;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures crisp pixel rendering without skewing */
+    display: block;
+}
+
+/* 📐 PIXEL-PERFECT DESIGN MATRIX BOX CONFIGURATIONS */
+.item-tall-elephant {
+    width: 32%;
+    height: 600px;
+}
+
+.item-wide-treehouse {
+    height: 288px;
+}
+
+.item-square-bison, .item-square-peacock {
+    width: 50%;
+    height: 288px;
+}
+
+.item-square-tiger {
+    width: 32%;
+    height: 320px;
+}
+
+.item-wide-deer {
+    width: 68%;
+    height: 320px;
+}
+
+.item-tall-bison {
+    width: 32%;
+    height: 560px;
+}
+
+.item-wide-snake, .item-wide-bear {
+    height: 268px;
+}
+
+.item-full-landscape-base {
+    width: 100%;
+    height: 380px;
+}
+
+/* Responsive Adaptive Fluid Breakpoints */
+@media (max-width: 850px) {
+    .gallery-flex-row, .gallery-split-row, .gallery-nested-column {
+        flex-direction: column;
+        width: 100% !important;
+    }
+    .gallery-item {
+        width: 100% !important;
+        height: 280px !important;
+    }
+}
+/* ==========================================================================
+   📸 FIGMA LAYOUT MATRIX CODES - EXACT HEIGHT CONTROL
+   ========================================================================== */
+
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff; /* Solid White Canvas setup */
+    width: 100%;
+}
+
+/* Master container setting absolute alignments without structural wraps */
+.gallery-master-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px; /* Strict spacing between Left & Right main tracks */
+}
+
+/* Left & Right Main Columns framework layout */
+.gallery-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.left-track {
+    width: 32%; /* Exact column space breakdown */
+}
+
+.right-track {
+    width: 68%;
+}
+
+/* Inner Horizontal side splitter block definitions */
+.gallery-row-splitter {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+/* Uniform card wrapper behaviors */
+.gallery-photo-card {
+    border-radius: 16px; /* Smooth card border curve geometry */
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.01);
+}
+
+.gallery-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Stops pixel destruction and layout flattening */
+    display: block;
+}
+
+/* 📐 RIGID PIXEL-HEIGHT RULES MATCHED DIRECTLY WITH FIGMA PROPERTIES */
+.card-tall {
+    height: 540px;
+}
+
+.card-medium {
+    height: 340px;
+}
+
+.card-short-wide {
+    height: 258px;
+}
+
+.card-square-split {
+    width: 50%;
+    height: 258px;
+}
+
+/* Responsive configurations for mobile adaptations */
+@media (max-width: 850px) {
+    .gallery-master-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .left-track, .right-track, .gallery-row-splitter {
+        width: 100% !important;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .gallery-photo-card, .card-square-split {
+        width: 100% !important;
+        height: 280px !important;
+    }
+}
+/* ==========================================================================
+   📸 FIGMA LAYOUT CONTROLLER - FIXED FIXED HEIGHTS ONLY
+   ========================================================================== */
+
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff; /* Sets background to crisp white */
+    width: 100%;
+}
+
+.gallery-master-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px; /* Exact gaps between columns */
+}
+
+.gallery-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Perfect Column Scaling Proportions */
+.left-track {
+    width: 32%;
+}
+
+.right-track {
+    width: 68%;
+}
+
+.gallery-row-splitter {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.gallery-photo-card {
+    border-radius: 16px; /* Curves matching Figma precisely */
+    overflow: hidden;
+    width: 100%;
+}
+
+.gallery-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Forces images to crop nicely instead of squishing */
+    display: block;
+}
+
+/* 📐 ABSOLUTE DESIGN DIMENSIONS FOR CARDS */
+.card-tall {
+    height: 560px; /* Tall box layout */
+}
+
+.card-medium {
+    height: 360px; /* Medium tiger profile layout */
+}
+
+.card-short-wide {
+    height: 268px; /* Wide horizontal strip cards */
+}
+
+.card-square-split {
+    width: 50%;
+    height: 268px; /* Mid-row split squares */
+}
+
+/* Responsive Fluid Layout for phones */
+@media (max-width: 850px) {
+    .gallery-master-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .left-track, .right-track, .gallery-row-splitter {
+        width: 100% !important;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .gallery-photo-card, .card-square-split {
+        width: 100% !important;
+        height: 280px !important;
+    }
+}
+
+/* ─── Lightbox ────────────────────────────────────────────── */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-img {
+  max-width: 90%;
+  max-height: 80%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  transition: opacity 0.2s ease;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  color: var(--clr-white);
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--clr-white);
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 1rem;
+}
+
+.lightbox-prev {
+  left: 1rem;
+}
+
+.lightbox-next {
+  right: 1rem;
+}

@@ -1,0 +1,300 @@
+/* ============================================================
+   contact.css — Contact Page Styles
+   Anaimalai Nature Safari - Figma Re-creation
+   ============================================================ */
+
+/* ─── Contact Hero ────────────────────────────────────────── */
+.contact-hero {
+  position: relative;
+  height: 60vh;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: var(--header-height);
+}
+
+.contact-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/images/img12.png');
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.4) 60%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  color: var(--clr-white);
+}
+
+.contact-hero-title {
+  font-size: var(--fs-hero);
+  font-weight: var(--fw-extrabold);
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.contact-hero-text {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+/* ─── Contact Grid & Containers ───────────────────────────── */
+.contact-section {
+  background-color: var(--clr-white);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  align-items: start;
+}
+
+/* Left details card */
+.details-card {
+  background-color: var(--clr-bg-light);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--clr-border);
+}
+
+.details-card-title {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-dark);
+  margin-bottom: 2rem;
+}
+
+.details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.details-list li {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.details-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--clr-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-white);
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.details-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.details-label {
+  font-size: var(--fs-xs);
+  color: var(--clr-text-muted);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.details-value {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-dark);
+  margin-top: 0.15rem;
+}
+
+/* Right contact form card */
+.contact-form-card {
+  background-color: var(--clr-white);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  border: 1px solid var(--clr-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-card-title {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-dark);
+  margin-bottom: 1.75rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-dark);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 1.25rem;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  background-color: var(--clr-bg-light);
+  color: var(--clr-text-dark);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--clr-primary);
+  background-color: var(--clr-white);
+}
+
+.form-group input.error,
+.form-group textarea.error {
+  border-color: #E53E3E;
+  background-color: #FFF5F5;
+}
+
+.form-error-msg {
+  font-size: var(--fs-xs);
+  color: #E53E3E;
+  display: none;
+}
+
+.form-error-msg.show {
+  display: block;
+}
+
+.form-submit-btn {
+  width: 100%;
+  justify-content: center;
+  padding-block: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.form-success {
+  display: none;
+  margin-top: 1.25rem;
+  background-color: var(--clr-accent-pale);
+  border: 1px solid var(--clr-accent);
+  color: var(--clr-primary);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-success.show {
+  display: flex;
+}
+
+/* ─── WhatsApp Bar ────────────────────────────────────────── */
+.whatsapp-bar {
+  background-color: var(--clr-accent-pale);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1.5px solid rgba(45, 106, 79, 0.1);
+  margin-top: 2rem;
+}
+
+.whatsapp-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.whatsapp-bar-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: var(--clr-primary);
+  color: var(--clr-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.whatsapp-bar-text h4 {
+  font-size: 1.1rem;
+  font-weight: var(--fw-bold);
+  color: var(--clr-text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.whatsapp-bar-text p {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-muted);
+}
+
+.btn-whatsapp {
+  background-color: var(--clr-primary);
+  color: var(--clr-white);
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--clr-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45, 106, 79, 0.15);
+}
+
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .whatsapp-bar {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  .whatsapp-bar-left {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,151 @@
+/* Gallery Page Styles - Figma Re-creation */
+
+/* Gallery Hero Section */
+.gallery-hero {
+    position: relative;
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    margin-top: 75px;
+}
+
+.gallery-hero-container {
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-hero-content {
+    max-width: 650px;
+    color: #ffffff;
+}
+
+.gallery-hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.gallery-hero-content p {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.55));
+    z-index: 2;
+}
+
+
+/* ==========================================================================
+   📸 FIGMA LAYOUT CONTROLLER - FIXED FIXED HEIGHTS ONLY
+   ========================================================================== */
+
+.gallery-display-section {
+    padding: 60px 0 100px 0;
+    background-color: #ffffff; /* Sets background to crisp white */
+    width: 100%;
+}
+
+.gallery-master-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px; /* Exact gaps between columns */
+}
+
+.gallery-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Perfect Column Scaling Proportions */
+.left-track {
+    width: 32%;
+}
+
+.right-track {
+    width: 68%;
+}
+
+.gallery-row-splitter {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.gallery-photo-card {
+    border-radius: 16px; /* Curves matching Figma precisely */
+    overflow: hidden;
+    width: 100%;
+}
+
+.gallery-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Forces images to crop nicely instead of squishing */
+    display: block;
+}
+
+/* 📐 ABSOLUTE DESIGN DIMENSIONS FOR CARDS */
+.card-tall {
+    height: 560px; /* Tall box layout */
+}
+
+.card-medium {
+    height: 360px; /* Medium tiger profile layout */
+}
+
+.card-short-wide {
+    height: 268px; /* Wide horizontal strip cards */
+}
+
+.card-square-split {
+    width: 50%;
+    height: 268px; /* Mid-row split squares */
+}
+
+/* Responsive Fluid Layout for phones */
+@media (max-width: 850px) {
+    .gallery-master-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .left-track, .right-track, .gallery-row-splitter {
+        width: 100% !important;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .gallery-photo-card, .card-square-split {
+        width: 100% !important;
+        height: 280px !important;
+    }
+}

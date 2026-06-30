@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Anaimalai Nature Safari</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header solid-white-nav">
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="./assets/logo.png" alt="Anaimalai Logo" class="nav-logo">
+                <div class="logo-text">
+                    <span class="logo-title dark-txt">ANAIMALAI</span>
+                    <span class="logo-subtitle dark-green-txt">NATURE SAFARI</span>
+                </div>
+            </div>
+            <nav class="nav-links dark-nav-links">
+                <a href="index.html">Home</a>
+                <a href="destination.html">Destination</a>
+                <a href="safari.html">Safari</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-action">
+                <a href="contact.html" class="btn-book">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="gallery-hero">
+        <div class="hero-bg-wrapper">
+            <img src="./assets/images/img20.png" alt="Elephants in river background" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container gallery-hero-container">
+            <div class="gallery-hero-content">
+                <h1>Gallery</h1>
+                <p>A glimpse into the wild beauty of Anaimalai.<br>Experience unforgettable moments captured in nature.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-display-section">
+        <div class="gallery-master-container">
+            
+            <div class="gallery-side-column left-track">
+                <div class="gallery-photo-card card-tall">
+                    <img src="./assets/images/img19.jpg" alt="Figma Tall Elephant">
+                </div>
+                <div class="gallery-photo-card card-medium">
+                    <img src="./assets/images/img22.png" alt="Figma Bengal Tiger">
+                </div>
+                <div class="gallery-photo-card card-tall">
+                    <img src="./assets/images/img25.png" alt="Figma Bison Portrait">
+                </div>
+            </div>
+
+            <div class="gallery-side-column right-track">
+                <div class="gallery-photo-card card-short-wide">
+                    <img src="./assets/images/img20.png" alt="Figma Treehouse">
+                </div>
+                
+                <div class="gallery-row-splitter">
+                    <div class="gallery-photo-card card-square-split">
+                        <img src="./assets/images/img21.png" alt="Figma Bison Standing">
+                    </div>
+                    <div class="gallery-photo-card card-square-split">
+                        <img src="./assets/images/img23.png" alt="Figma Peacock">
+                    </div>
+                </div>
+
+                <div class="gallery-photo-card card-short-wide">
+                    <img src="./assets/images/img24.png" alt="Figma Deer Herd">
+                </div>
+
+                <div class="gallery-photo-card card-short-wide">
+                    <img src="./assets/images/img26.png" alt="Figma Python Snake">
+                </div>
+
+                <div class="gallery-photo-card card-short-wide">
+                    <img src="./assets/images/img27.png" alt="Figma Sloth Bear">
+                </div>
+
+                <div class="gallery-photo-card card-short-wide">
+                    <img src="./assets/images/img28.png" alt="Figma Wild Animal Base">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-col footer-brand">
+                <div class="footer-logo-area">
+                    <img src="./assets/logo.png" alt="Anaimalai Logo" class="footer-logo">
+                    <div class="footer-logo-text">
+                        <span class="f-title">ANAIMALAI</span>
+                        <span class="f-subtitle">NATURE SAFARI</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Experience the wild like never before. Join us for an unforgettable journey through the heart of nature.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destination.html">Destination</a></li>
+                    <li><a href="safari.html">Safari</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Top Destinations</h3>
+                <ul>
+                    <li><a href="#">Topslip</a></li>
+                    <li><a href="#">Parambikulam</a></li>
+                    <li><a href="#">Valparai</a></li>
+                    <li><a href="#">Ooty</a></li>
+                    <li><a href="#">Munnar</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Contact Us</h3>
+                <p>+91 9876543210</p>
+                <p class="email-text">info@anaimalaisafari.com</p>
+                <p>Anaimalai, Coimbatore<br>TamilNadu, India</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+      <button class="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+      <button class="lightbox-prev" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+      <img class="lightbox-img" src="" alt="">
+      <button class="lightbox-next" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
